@@ -1,1 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>System Alert</title>
 
+<style>
+body{
+    background:black;
+    color:red;
+    font-family:monospace;
+    text-align:center;
+    padding-top:100px;
+}
+
+h1{
+    font-size:50px;
+    animation: blink 0.5s infinite;
+}
+
+@keyframes blink{
+    50%{opacity:0;}
+}
+</style>
+</head>
+
+<body>
+
+<h1> LALA </h1>
+
+<p>Scanning private files...</p>
+
+<script>
+function spamMessages() {
+
+    alert("WARNING: Virus Detected!");
+    alert("Uploading passwords...");
+    alert("Sending photos to hacker...");
+    alert("Deleting system files...");
+
+}
+
+setInterval(spamMessages, 4000);
+</script>
+
+</body>
+</html>
